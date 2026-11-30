@@ -174,14 +174,14 @@ One set of work products for the module and one set for each component of the mo
           - :need:`gd_temp__mod_ver_report`
           - <automated>
           - <Link to issue>
-          - :need:`doc__mod_temp_verification_report`
+          - :need:`doc__training_module_verification_report`
           - <automated>
 
         * - :need:`wp__module_sw_release_note`
           - :need:`gd_temp__rel_mod_rel_note`
           - <automated>
           - <Link to issue>
-          - :need:`doc__mod_temp_module_name_release_note`
+          - :need:`doc__training_module_release_note`
           - <automated>
 
         * - :need:`wp__module_user_manual`
@@ -262,7 +262,7 @@ One set of work products for the module and one set for each component of the mo
           - :need:`gd_guidl__verification_guide`
           - <automated>
           - <Link to issue>
-          - :need:`doc__mod_temp_verification_report`
+          - :need:`doc__training_module_verification_report`
           - <automated>
 
         * - :need:`wp__sw_implementation_inspection`
@@ -276,5 +276,5 @@ One set of work products for the module and one set for each component of the mo
           - :need:`gd_guidl__verification_guide`
           - <automated>
           - <Link to issue>
-          - :need:`doc__mod_temp_verification_report`
+          - :need:`doc__training_module_verification_report`
           - <automated>

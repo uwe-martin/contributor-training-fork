@@ -18,8 +18,8 @@ Training_Module Release Note
 .. note:: Document header
 
 .. document:: Training_Module Release Note
-   :id: doc__mod_temp_module_name_release_note
-   :status: draft
+   :id: doc__training_module_release_note
+   :status: valid
    :version: 1
    :safety: ASIL_B
    :security: NO
@@ -30,7 +30,7 @@ Training_Module Release Note
     The above directive must be updated according to your Module.
 
     - Modify ``Your Module Name`` to be your Module Name
-    - Modify ``id`` to be your Module Name in upper snake case preceded by ``doc_`` and followed by ``release_note``
+    - Modify ``id`` to be your Module Name in upper snake case preceded by ``doc__`` and followed by ``release_note``
     - Adjust ``status`` to be ``valid``
     - Adjust ``safety`` and ``tags`` according to your needs
 
@@ -45,7 +45,7 @@ Training_Module Release Note
 Overview
 ^^^^^^^^
 
-This document provides an overview of the changes, improvements, and bug fixes included in the software module release version vX.Y.Z
+This document provides an overview of the changes, improvements, and bug fixes included in the software module release version v0.1.0
 as compared to the module's origin release (which is usually the previous release).
 
 Disclaimer
@@ -61,61 +61,52 @@ Changes to the Module
 New Features
 ------------
 
-- **Feature 1:** Brief description of the new feature.
-- **Feature 2:** Brief description of the new feature.
-- **Feature 3:** Brief description of the new feature.
+- **Feature 1:** Example feature description.
 
 Improvements
 ------------
 
-- **Improvement 1:** Brief description of the improvement.
-- **Improvement 2:** Brief description of the improvement.
-- **Improvement 3:** Brief description of the improvement.
+- **Improvement 1:** Example improvement description.
 
 Bug Fixes
 ---------
 
-- **Bug 1:** Brief description of the bug fix.
-- **Bug 2:** Brief description of the bug fix.
-- **Bug 3:** Brief description of the bug fix.
+- **Bug 1:** Example bug fix description.
 
 Other changes by Label
 ----------------------
 
-- **Label 1/Refactor 1:** Brief description of the change.
-- **Label 2/Refactor 2:** Brief description of the change.
-- **Label 3/Refactor 3:** Brief description of the change.
+- **Label 1/Refactor 1:** Example description of the change.
 
 Compatibility
 ^^^^^^^^^^^^^
 
-- **Dependencies:** List any dependencies and their versions.
+- **Dependencies:** None.
 
 Performed Verification
 ^^^^^^^^^^^^^^^^^^^^^^
 
 This release note is based on the verification as documented in module verification report
-:need:`doc__mod_temp_verification_report`.
+:need:`doc__training_module_verification_report`.
 
 Known Issues
 ------------
 
 The following issues are known for this release and will be addressed in v0.2.0:
+
 - **Issue 1:** A missed cycle is not reported separately; the consumer detects it by its own timeout, see `score/component_example`. No safety impact.
 - **Issue 2:** The component example has no integration test on target hardware yet. No safety impact, because the module is not released for production.
 
 Known Vulnerabilities
 ---------------------
 
-- **CVE 1:** Brief description of the known CVE. Justification regarding security impact.
-- **CVE 2:** Brief description of the known CVE. Justification regarding security impact.
-- **CVE 3:** Brief description of the known CVE. Justification regarding security impact.
+- **CVE 1:** Example description of a CVE. It is not real, hence no impact.
 
 Upgrade Instructions
 ^^^^^^^^^^^^^^^^^^^^
 
-1. **Step 1:** Description of the first step.
-2. **Step 2:** Description of the second step.
-3. **Step 3:** Description of the third step.
+1. **Step 1:** Example description of the first step.
+2. **Step 2:** Example description of the second step.
+3. **Step 3:** Example description of the third step.
 
 For any questions or support, please contact the *Project lead* or raise an issue/discussion.
