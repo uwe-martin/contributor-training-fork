@@ -28,7 +28,7 @@
     The above directive must be updated according to your Component.
 
     - Modify ``Component Name`` to be your Component Name
-    - Modify ``id`` to be your Component Name in upper snake case preceded by ``doc__`` and followed by ``_requirements``
+    - Modify ``id`` to be your Component Name in lower snake case preceded by ``doc__`` and followed by ``_requirements``
     - Adjust ``status`` to be ``valid``
     - Adjust ``safety``, ``security`` and ``tags`` according to your needs
 
@@ -38,31 +38,41 @@
 Functional Requirements
 -----------------------
 
-.. code-block:: rst
+.. comp_req:: Some Title
+   :id: comp_req__mod_temp_component_name__some_title
+   :reqtype: Functional
+   :security: YES
+   :safety: ASIL_B
+   :derived_from: feat_req__example_feature__example_req
+   :status: valid
+   :version: 1
+   :satisfied_by: comp__mod_temp_component_name_template
 
-   .. comp_req:: Some Title
-      :id: comp_req__mod_temp_component_name__some_title
-      :reqtype: Process
-      :security: YES
-      :safety: ASIL_B
-      :derived_from: feat_req__example_feature__example_req
-      :status: valid
-      :version: 1
-      :satisfied_by: comp__mod_temp_component_name_template
+   The component shall return the greeting "Hello, <name>!" for a given name through make_hello_message.
 
-      The Component shall do xyz to another component to bring it to this condition at this time
-
-      Note: (optional, not to be verified)
+   Note: (optional, not to be verified)
 
 .. attention::
     The above directive must be updated according to your component requirements.
 
     - Replace the example content by the real content for your first requirement
-    - Set ``derived_from`` with links to Feature requirements
+    - ``derived_from`` is an optional link to Feature requirements; include it when applicable
     - Set ``satisfied_by`` with a link to the right Component id
     - Set ``safety`` and ``security`` to the right value
     - Set the status to valid and start the review/merge process
     - Add other needed requirements for your component
+
+.. comp_req:: Report heartbeat status
+   :id: comp_req__component_example__heartbeat_status
+   :reqtype: Functional
+   :security: NO
+   :safety: ASIL_B
+   :derived_from: feat_req__example_feature__example_req
+   :satisfied_by: comp__mod_temp_component_example_1
+   :status: valid
+   :version: 1
+
+   The Component shall report its heartbeat status to the module once per cycle.
 
 Assumption of Use Requirements
 ------------------------------
@@ -105,3 +115,44 @@ Hints
 
 .. needextend:: "c.this_doc()"
    :+tags: component_name
+
+Heartbeat Requirements
+----------------------
+
+.. stkh_req:: Heartbeat supervision
+   :id: stkh_req__mtfn__heartbeat
+   :reqtype: Functional
+   :safety: QM
+   :security: NO
+   :rationale: needed for the heartbeat feature
+   :status: valid
+   :version: 1
+   :valid_from: v0.1.0
+
+   The platform shall supervise that its components are alive.
+
+.. feat_req:: Heartbeat supervision
+   :id: feat_req__component_example__hb_supervision
+   :reqtype: Functional
+   :security: NO
+   :safety: QM
+   :derived_from: stkh_req__mtfn__heartbeat
+   :status: valid
+   :version: 1
+   :valid_from: v0.1.0
+   :satisfied_by: feat__mtef
+
+   The feature shall supervise the heartbeat of each registered component.
+
+.. comp_req:: Detect a missing heartbeat
+   :id: comp_req__component_example__hb_missing
+   :reqtype: Functional
+   :security: NO
+   :safety: QM
+   :derived_from: feat_req__component_example__hb_supervision
+   :satisfied_by: comp__mod_temp_component_example_1
+   :status: valid
+   :version: 1
+
+   The Component shall detect a missing heartbeat within two heartbeat periods,
+   where the heartbeat period is defined by the system configuration.

@@ -18,21 +18,26 @@
 =========================
 
 .. document:: [Module Name] User Manual
-   :id: doc__user_manual
+   :id: doc__mod_temp_module_name_user_manual
    :status: draft
    :version: 1
    :safety: QM
    :security: NO
    :realizes: wp__module_user_manual[version==1]
-
+   :tags: template
 
 .. attention::
-    Update the document metadata according to your needs.
+    The above directive must be updated according to your Module.
+
+    - Modify ``Your Module Name`` to be your Module Name
+    - Modify ``id`` to be your Module Name in lower snake case preceded by ``doc__`` and followed by ``_user_manual``
+    - Adjust ``status`` to be ``valid``
+    - Adjust ``safety``, ``security`` and ``tags`` according to your needs
 
 Overview
 ========
 
-This user manual provides comprehensive guidance for using the [Your Module Name] module from an end customer perspective.
+This user manual provides comprehensive guidance for using the Training_Module module from an end customer perspective.
 It covers installation, configuration, basic usage, and best practices for integrating this module
 into your project.
 
@@ -47,8 +52,8 @@ Environment Needs
 Basic needed software environment for the module development and usage:
 
 * **C++**: C++17 or later
-* **Rust**: 1.70 or later (if Rust support is included)
-* **Build System**: Bazel 6.0 or later
+* **Rust**: 1.70 or later
+* **Build System**: Bazel 8.8.2 or later
 * **Operating Systems**: Linux, QNX
 
 Dependencies
@@ -101,7 +106,7 @@ Integrating with Your Project
    .. code-block:: python
 
       # In your MODULE.bazel
-      bazel_dep(name = "module_template", version = "1.0")
+      bazel_dep(name = "score_module_template", version = "1.0")
 
 2. Reference in your build files:
 
@@ -109,7 +114,7 @@ Integrating with Your Project
 
       cc_library(
           name = "my_target",
-          deps = ["@module_template//score/component_example:component_example"],
+          deps = ["@score_module_template//score/component_example:component_example"],
       )
 
 3. Include headers and compile your code
