@@ -549,15 +549,15 @@
                   
   <section id="verification-report">
 <h1>Verification Report<a class="headerlink" href="#verification-report" title="Link to this heading">#</a></h1>
-<div class="need_container docutils container" id="SNCB-955c4ef4">
-<div class="pst-scrollable-table-container"><table class="need needs_grid_complex needs_layout_score needs_style_none needs_type_document table" id="doc__mod_temp_verification_report">
+<div class="need_container docutils container" id="SNCB-e0a43099">
+<div class="pst-scrollable-table-container"><table class="need needs_grid_complex needs_layout_score needs_style_none needs_type_document table" id="doc__training_module_verification_report">
 <tbody>
 <tr class="head row-odd"><td class="head_left" colspan="2"><div class="needs_head_left line-block">
-<div class="line"><span><span class="needs_title"><span class="needs_data">[Module Name] Verification Report</span></span></span></div>
+<div class="line"><span><span class="needs_title"><span class="needs_data">Training_Module Verification Report</span></span></span></div>
 </div>
 </td>
 <td class="head_center" colspan="2"><div class="needs_head line-block">
-<div class="line"><span><span class="needs_status"><span class="needs_label">status: </span><span class="needs_data">draft</span></span></span></div>
+<div class="line"><span><span class="needs_status"><span class="needs_label">status: </span><span class="needs_data">valid</span></span></span></div>
 <div class="line"><span><span class="needs_security"><span class="needs_label">security: </span><span class="needs_data">NO</span></span></span></div>
 <div class="line"><span><span class="needs_safety"><span class="needs_label">safety: </span><span class="needs_data">ASIL_B</span></span></span></div>
 </div>
@@ -577,10 +577,10 @@
 </td>
 <td class="meta" colspan="3"></td>
 </tr>
-<tr class="content row-odd"><td class="content" colspan="6"><p>Verification report for the [Module Name] module. This report is generated based on the module verification plan and the module verification work product (<a class="external_link reference external" href="https://eclipse-score.github.io/process_description//main/process_areas/verification/verification_workproducts.html#wp__verification_module_ver_report">wp__verification_module_ver_report</a>), and covers all components of the module.</p></td>
+<tr class="content row-odd"><td class="content" colspan="6"><p>Verification report for the Training_Module module. This report is generated based on the module verification plan and the module verification work product (<a class="external_link reference external" href="https://eclipse-score.github.io/process_description//main/process_areas/verification/verification_workproducts.html#wp__verification_module_ver_report">wp__verification_module_ver_report</a>), and covers all components of the module.</p></td>
 </tr>
 <tr class="footer row-even"><td class="footer_left" colspan="2"><div class="needs_footer_left line-block">
-<div class="line"><span><span class="needs-id"><a class="reference internal" href="#doc__mod_temp_verification_report" title="doc__mod_temp_verification_report">doc__mod_temp_verification_report</a></span></span></div>
+<div class="line"><span><span class="needs-id"><a class="reference internal" href="#doc__training_module_verification_report" title="doc__training_module_verification_report">doc__training_module_verification_report</a></span></span></div>
 </div>
 </td>
 <td class="footer" colspan="2"><div class="needs_footer line-block">
@@ -593,6 +593,78 @@
 </table>
 </div>
 </div>
+<style>
+.wp-doc-table td .needstable_wrapper,
+.wp-doc-table td .pst-scrollable-table-container {
+    margin: 0; padding: 0; overflow: visible;
+}
+.wp-doc-table td table.NEEDS_TABLE,
+.wp-doc-table td table.NEEDS_DATATABLES {
+    border: 0; margin: 0; box-shadow: none; background: transparent;
+    width: auto;
+}
+.wp-doc-table td table.NEEDS_TABLE thead,
+.wp-doc-table td table.NEEDS_DATATABLES thead { display: none; }
+.wp-doc-table td table.NEEDS_TABLE tbody tr,
+.wp-doc-table td table.NEEDS_DATATABLES tbody tr { background: transparent; }
+.wp-doc-table td table.NEEDS_TABLE tbody td,
+.wp-doc-table td table.NEEDS_DATATABLES tbody td {
+    border: 0; padding: 0; background: transparent;
+}
+.wp-doc-table td .dataTables_wrapper .dataTables_length,
+.wp-doc-table td .dataTables_wrapper .dataTables_filter,
+.wp-doc-table td .dataTables_wrapper .dataTables_info,
+.wp-doc-table td .dataTables_wrapper .dataTables_paginate { display: none; }
+
+/* All bars of a safety class are one figure, sized for one half of the
+   ASIL B | QM pair; the cap keeps single charts at the same scale. */
+img.score-report-bars {
+    display: block; width: 100%; max-width: 32em; height: auto;
+    margin: 0 0 0.6em 0;
+}
+
+p.rubric.safety-class-heading {
+    display: inline-block; margin: 0.9em 0 0.3em 0;
+    padding: 0.15em 0.9em; border-radius: 1em;
+    font-size: 0.95em; font-weight: 600; color: #ffffff;
+}
+p.rubric.safety-class-heading.safety-asil-b { background: #1f4e79; }
+p.rubric.safety-class-heading.safety-qm { background: #6c757d; }
+
+/* Stands in for the chart of a safety class without any Need. */
+.empty-chart {
+    padding: 0.2em 0.8em; margin-bottom: 0.5em;
+    border: 2px dashed #b0b0b0; border-radius: 6px;
+    color: #6c757d; font-style: italic;
+}
+
+/* One-line colour legend above every chart pair; hover explains a colour,
+   the details below explain all colours for keyboard users too. */
+.chart-legend {
+    display: flex; flex-wrap: wrap; gap: 0.3em 1.6em;
+    margin: 0.2em 0 0.2em 0; font-size: 0.85em;
+}
+.chart-legend-group {
+    display: inline-flex; flex-wrap: wrap; align-items: center;
+    gap: 0.2em 0.8em;
+}
+.chart-legend-group > span[title] { cursor: help; }
+.chart-legend-head { font-weight: 600; }
+.chart-legend-dot {
+    display: inline-block; width: 0.8em; height: 0.8em;
+    margin-right: 0.35em; border-radius: 50%; vertical-align: -0.05em;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+}
+.chart-legend-details { margin: 0 0 0.4em 0; font-size: 0.85em; }
+.chart-legend-details > summary { cursor: pointer; }
+.chart-legend-details > p { margin: 0.4em 0 0 1em; }
+</style><section id="components">
+<h2>Components<a class="headerlink" href="#components" title="Link to this heading">#</a></h2>
+<section id="component-overview">
+<h3>Component Overview<a class="headerlink" href="#component-overview" title="Link to this heading">#</a></h3>
+<p class="needs_filter_warning" id="needtable-verification_report/module_verification_report-0">No needs passed the filters</p>
+</section>
+</section>
 <div class="admonition attention">
 <p class="admonition-title">Attention</p>
 <p>The verification report is automatically generated by a tool based on the code block above (see <a class="reference external" href="https://github.com/eclipse-score/docs-as-code/blob/main/src/needs_templates/module_verification_report.need">module_verification_report.need</a>). It contains all information required for module verification, is based on the module verification plan and the module verification work product (<a class="external_link reference external" href="https://eclipse-score.github.io/process_description//main/process_areas/verification/verification_workproducts.html#wp__verification_module_ver_report">wp__verification_module_ver_report</a>), and covers all components of the module.</p>
@@ -732,6 +804,21 @@
                 <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
                 <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#components">Components</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#component-overview">Component Overview</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
 
   <div class="sidebar-secondary-item">
 
