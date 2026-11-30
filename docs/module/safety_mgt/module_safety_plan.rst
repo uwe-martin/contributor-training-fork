@@ -126,12 +126,12 @@ Module Work products List
         * - :need:`wp__verification_module_ver_report`
           - :need:`gd_temp__mod_ver_report`
           - :ndf:`copy('status', need_id='gd_temp__mod_ver_report')`
-          - :need:`doc__mod_temp_verification_report`
+          - :need:`doc__training_module_verification_report`
 
         * - :need:`wp__module_sw_release_note`
           - :need:`gd_temp__rel_mod_rel_note`
           - :ndf:`copy('status', need_id='gd_temp__rel_mod_rel_note')`
-          - :need:`doc__mod_temp_module_name_release_note`
+          - :need:`doc__training_module_release_note`
 
         * - :need:`wp__module_user_manual`
           - :need:`gd_temp__rel_mod_user_manual`
