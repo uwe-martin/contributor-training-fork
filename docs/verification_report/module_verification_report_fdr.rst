@@ -12,7 +12,7 @@
    # SPDX-License-Identifier: Apache-2.0
    # *******************************************************************************
 
-.. _quality workproduct review checklist:
+.. _module verification report review checklist:
 
 Checklist Quality Work Product Review
 =====================================
@@ -64,7 +64,7 @@ General plan review checklist template
           -
         * - PMP_00_04
           - Are there any open issues related to the last release?
-          - yes
+          - no
           - Look description of last release.
           - No open issues found.
         * - PMP_00_05
