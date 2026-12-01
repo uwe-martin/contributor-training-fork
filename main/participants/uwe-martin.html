@@ -207,6 +207,13 @@
                 <ul id="pst-nav-more-links" class="dropdown-menu">
                     
 <li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../verification_report/module_verification_report_fdr.html">
+    Checklist Quality Work Product Review
+  </a>
+</li>
+
+
+<li class=" ">
   <a class="nav-link dropdown-item nav-internal" href="../components/index.html">
     Components
   </a>
@@ -382,6 +389,13 @@
 <li class="nav-item ">
   <a class="nav-link nav-internal" href="../verification_report/module_verification_report.html">
     Verification Report
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../verification_report/module_verification_report_fdr.html">
+    Checklist Quality Work Product Review
   </a>
 </li>
 
@@ -840,6 +854,35 @@ Hence, the additional need to have “green” CI.</p>
 <h2>12 Find what the S-CORE project decided about it<a class="headerlink" href="#find-what-the-s-core-project-decided-about-it" title="Link to this heading">#</a></h2>
 <p><a class="external_link reference external" href="https://eclipse-score.github.io/process_description//main/process_areas/verification/verification_workproducts.html#wp__verification_plan">wp__verification_plan</a> needs to be updated.</p>
 </section>
+<section id="retrospective">
+<h2>Retrospective<a class="headerlink" href="#retrospective" title="Link to this heading">#</a></h2>
+<section id="inconsistencies-observed-during-the-training">
+<h3>Inconsistencies observed during the training<a class="headerlink" href="#inconsistencies-observed-during-the-training" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>The setup script (<code class="docutils literal notranslate"><span class="pre">training/setup.py</span></code>) used SSH URLs (<code class="docutils literal notranslate"><span class="pre">git&#64;github.com:</span></code>), which does not work in environments where SSH is blocked by a corporate firewall (e.g., my company). HTTPS should be the default.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">docs-publish</span></code> workflow repeatedly failed because GitHub Pages was not configured to use GitHub Actions as a source. The setup instructions do not mention this prerequisite.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">on-daily.yml</span></code> workflow was missing <code class="docutils literal notranslate"><span class="pre">issues:</span> <span class="pre">write</span></code> and <code class="docutils literal notranslate"><span class="pre">pull-requests:</span> <span class="pre">write</span></code> permissions, causing startup failures. This was introduced by the upstream merge but not caught by the template.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">REUSE.toml</span></code> did not cover <code class="docutils literal notranslate"><span class="pre">training/reviews/*.json</span></code>, causing <code class="docutils literal notranslate"><span class="pre">reuse-lint-file</span></code> to fail on PR branches that included training data files.</p></li>
+<li><p>The <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">attention::</span></code> blocks in document templates contain instructions like “preceded by <code class="docutils literal notranslate"><span class="pre">doc_</span></code>” (single underscore), while the actual convention throughout the repo is <code class="docutils literal notranslate"><span class="pre">doc__</span></code> (double underscore). This is misleading for new contributors.</p></li>
+<li><p>The defect branches are created from the root commit, so merging them into main requires <code class="docutils literal notranslate"><span class="pre">--allow-unrelated-histories</span></code> or produces large merge conflicts. This is not explained in the task descriptions.</p></li>
+<li><p>PR #5 (r5-safety) contained a claim referencing a call on 2026-10-22, but the commit was dated 2026-10-14 — before the claimed call took place.</p></li>
+</ul>
+</section>
+<section id="recommended-additions-to-the-training">
+<h3>Recommended additions to the training<a class="headerlink" href="#recommended-additions-to-the-training" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><strong>GitHub Pages setup</strong>: Add a step in TRAINING.md to configure GitHub Pages source to “GitHub Actions” before the first merge to main.</p></li>
+<li><p><strong>Sphinx-Needs primer</strong>: The training relies heavily on Sphinx-Needs directives (<code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">document::</span></code>, <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">aou_req::</span></code>, <code class="docutils literal notranslate"><span class="pre">:need:</span></code>), but there is no introduction to the Sphinx-Needs ecosystem. A brief overview of need types, attributes, and cross-referencing would reduce the steepness of the initial learning curve.</p></li>
+<li><p><strong>Process role reference</strong>: Tasks 3.2 and 4.2 require identifying process roles (owner, trigger) for open points, but the mapping between process roles and document responsibilities is spread across multiple external sources. A consolidated reference or link would help.</p></li>
+</ul>
+</section>
+<section id="next-steps-first-issues">
+<h3>Next steps/first issues<a class="headerlink" href="#next-steps-first-issues" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Comparing architecture documentation with actual implementation - not proposed by any issues, but helpful for getting understanding of the code and getting to use Sphinx.</p></li>
+</ul>
+</section>
+</section>
 </section>
 
 
@@ -893,6 +936,12 @@ Hence, the additional need to have “green” CI.</p>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#repair-the-defect-branches">10 Repair the defect branches</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#find-the-process-behind-your-work-product">11 Find the process behind your work product</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#find-what-the-s-core-project-decided-about-it">12 Find what the S-CORE project decided about it</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#retrospective">Retrospective</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#inconsistencies-observed-during-the-training">Inconsistencies observed during the training</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#recommended-additions-to-the-training">Recommended additions to the training</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#next-steps-first-issues">Next steps/first issues</a></li>
+</ul>
+</li>
 </ul>
   </nav></div>
 
