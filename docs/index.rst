@@ -57,6 +57,7 @@ The Module documentation covers the module-level view, including architecture, s
 
    module/index
    verification_report/module_verification_report
+   verification_report/module_verification_report_fdr
 
 .. needtable::
    :filter: docname is not None and (docname.startswith("module/") or docname.startswith("verification_report/"))

@@ -308,3 +308,28 @@ The chain is as follows:
 ------------------------------------------------
 
 :need:`wp__verification_plan` needs to be updated.
+
+Retrospective
+-------------
+
+Inconsistencies observed during the training
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* The setup script (``training/setup.py``) used SSH URLs (``git@github.com:``), which does not work in environments where SSH is blocked by a corporate firewall (e.g., my company). HTTPS should be the default.
+* The ``docs-publish`` workflow repeatedly failed because GitHub Pages was not configured to use GitHub Actions as a source. The setup instructions do not mention this prerequisite.
+* The ``on-daily.yml`` workflow was missing ``issues: write`` and ``pull-requests: write`` permissions, causing startup failures. This was introduced by the upstream merge but not caught by the template.
+* The ``REUSE.toml`` did not cover ``training/reviews/*.json``, causing ``reuse-lint-file`` to fail on PR branches that included training data files.
+* The ``.. attention::`` blocks in document templates contain instructions like "preceded by ``doc_``" (single underscore), while the actual convention throughout the repo is ``doc__`` (double underscore). This is misleading for new contributors.
+* The defect branches are created from the root commit, so merging them into main requires ``--allow-unrelated-histories`` or produces large merge conflicts. This is not explained in the task descriptions.
+* PR #5 (r5-safety) contained a claim referencing a call on 2026-10-22, but the commit was dated 2026-10-14 — before the claimed call took place.
+
+Recommended additions to the training
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+* **GitHub Pages setup**: Add a step in TRAINING.md to configure GitHub Pages source to "GitHub Actions" before the first merge to main.
+* **Sphinx-Needs primer**: The training relies heavily on Sphinx-Needs directives (``.. document::``, ``.. aou_req::``, ``:need:``), but there is no introduction to the Sphinx-Needs ecosystem. A brief overview of need types, attributes, and cross-referencing would reduce the steepness of the initial learning curve.
+* **Process role reference**: Tasks 3.2 and 4.2 require identifying process roles (owner, trigger) for open points, but the mapping between process roles and document responsibilities is spread across multiple external sources. A consolidated reference or link would help.
+
+Next steps/first issues
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* Comparing architecture documentation with actual implementation - not proposed by any issues, but helpful for getting understanding of the code and getting to use Sphinx.

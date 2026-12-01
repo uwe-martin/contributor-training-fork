@@ -48,5 +48,6 @@ Module Documents
 
    manuals/index
    release/release_note
+   release/release_note_fdr
    safety_mgt/index
    security_mgt/index
