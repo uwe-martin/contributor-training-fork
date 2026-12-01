@@ -45,7 +45,7 @@ AoU
    :status: valid
    :version: 1
 
-   The integrator shall restart a component whose heartbeat is missing within 1 microsecond.
+   The integrator shall restart a component whose heartbeat is missing within 10 ms.
 
 .. aou_req:: Configure the heartbeat period
    :id: aou_req__feature_name__hb_period
@@ -55,6 +55,4 @@ AoU
    :status: valid
    :version: 1
 
-   The integrator shall configure a heartbeat period of TBD ms.
-
-No further Assumptions of Use are needed; we agreed on this with the integrator in the call on 2026-10-22.
+   The integrator shall configure a heartbeat period of 1 ms.
