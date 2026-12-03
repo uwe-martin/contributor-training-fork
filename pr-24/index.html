@@ -207,6 +207,13 @@
                 <ul id="pst-nav-more-links" class="dropdown-menu">
                     
 <li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="verification_report/module_verification_report_fdr.html">
+    Checklist Quality Work Product Review
+  </a>
+</li>
+
+
+<li class=" ">
   <a class="nav-link dropdown-item nav-internal" href="components/index.html">
     Components
   </a>
@@ -389,6 +396,13 @@
 
 
 <li class="nav-item ">
+  <a class="nav-link nav-internal" href="verification_report/module_verification_report_fdr.html">
+    Checklist Quality Work Product Review
+  </a>
+</li>
+
+
+<li class="nav-item ">
   <a class="nav-link nav-internal" href="components/index.html">
     Components
   </a>
@@ -560,26 +574,14 @@ templates and guidelines.&gt;</p>
 <td class="needs_security"><p>NO</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-odd"><td class="needs_title"><p>[Feature Name] Feature AoU</p></td>
-<td class="needs_id"><p><a class="reference internal" href="features/safety_analysis/aou_requirements.html#doc__feature_name_feat_aou">doc__feature_name_feat_aou</a></p></td>
-<td class="needs_safety"><p>ASIL_B</p></td>
-<td class="needs_security"><p>NO</p></td>
-<td class="needs_status"><p>draft</p></td>
-</tr>
-<tr class="need row-even"><td class="needs_title"><p>[Feature Name] Feature Security AoU</p></td>
+<tr class="need row-odd"><td class="needs_title"><p>[Feature Name] Feature Security AoU</p></td>
 <td class="needs_id"><p><a class="reference internal" href="features/security_analysis/aou_requirements.html#doc__feature_name_sec_feat_aou">doc__feature_name_sec_feat_aou</a></p></td>
 <td class="needs_safety"><p>QM</p></td>
 <td class="needs_security"><p>YES</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-odd"><td class="needs_title"><p>[Feature Name] FMEA</p></td>
+<tr class="need row-even"><td class="needs_title"><p>[Feature Name] FMEA</p></td>
 <td class="needs_id"><p><a class="reference internal" href="features/safety_analysis/fmea.html#doc__feature_name_fmea">doc__feature_name_fmea</a></p></td>
-<td class="needs_safety"><p>ASIL_B</p></td>
-<td class="needs_security"><p>NO</p></td>
-<td class="needs_status"><p>draft</p></td>
-</tr>
-<tr class="need row-even"><td class="needs_title"><p>[Feature Name] Safety WPs</p></td>
-<td class="needs_id"><p><a class="reference internal" href="features/safety_planning/index.html#doc__feature_example_safety_wp">doc__feature_example_safety_wp</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>NO</p></td>
 <td class="needs_status"><p>draft</p></td>
@@ -589,6 +591,18 @@ templates and guidelines.&gt;</p>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>YES</p></td>
 <td class="needs_status"><p>draft</p></td>
+</tr>
+<tr class="need row-even"><td class="needs_title"><p>Heartbeat Feature AoU</p></td>
+<td class="needs_id"><p><a class="reference internal" href="features/safety_analysis/aou_requirements.html#doc__feature_name_feat_aou">doc__feature_name_feat_aou</a></p></td>
+<td class="needs_safety"><p>ASIL_B</p></td>
+<td class="needs_security"><p>NO</p></td>
+<td class="needs_status"><p>valid</p></td>
+</tr>
+<tr class="need row-odd"><td class="needs_title"><p>Heartbeat Safety WPs</p></td>
+<td class="needs_id"><p><a class="reference internal" href="features/safety_planning/index.html#doc__feature_example_safety_wp">doc__feature_example_safety_wp</a></p></td>
+<td class="needs_safety"><p>ASIL_B</p></td>
+<td class="needs_security"><p>NO</p></td>
+<td class="needs_status"><p>valid</p></td>
 </tr>
 </tbody>
 </table>
@@ -602,6 +616,7 @@ templates and guidelines.&gt;</p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="module/index.html">Module</a></li>
 <li class="toctree-l1"><a class="reference internal" href="verification_report/module_verification_report.html">Verification Report</a></li>
+<li class="toctree-l1"><a class="reference internal" href="verification_report/module_verification_report_fdr.html">Checklist Quality Work Product Review</a></li>
 </ul>
 </div>
 <div class="needstable_wrapper docutils container" id="needtable-index-1">
@@ -622,77 +637,89 @@ templates and guidelines.&gt;</p>
 </tr>
 </thead>
 <tbody>
-<tr class="need row-even"><td class="needs_title"><p>[Module Name] Release Note</p></td>
-<td class="needs_id"><p><a class="reference internal" href="module/release/release_note.html#doc__mod_temp_module_name_release_note">doc__mod_temp_module_name_release_note</a></p></td>
-<td class="needs_safety"><p>ASIL_B</p></td>
-<td class="needs_security"><p>NO</p></td>
-<td class="needs_status"><p>draft</p></td>
-</tr>
-<tr class="need row-odd"><td class="needs_title"><p>[Module Name] Safety Analysis Checklist</p></td>
+<tr class="need row-even"><td class="needs_title"><p>[Module Name] Safety Analysis Checklist</p></td>
 <td class="needs_id"><p><a class="reference internal" href="module/safety_mgt/module_safety_analysis_fdr.html#doc__mod_temp_module_name_safety_analysis_fdr">doc__mod_temp_module_name_safety_analysis_fdr</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>NO</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-even"><td class="needs_title"><p>[Module Name] Safety Manual</p></td>
+<tr class="need row-odd"><td class="needs_title"><p>[Module Name] Safety Manual</p></td>
 <td class="needs_id"><p><a class="reference internal" href="module/manuals/safety_manual.html#doc__mod_temp_module_name_safety_manual">doc__mod_temp_module_name_safety_manual</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>NO</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-odd"><td class="needs_title"><p>[Module Name] Safety Package Formal Review</p></td>
+<tr class="need row-even"><td class="needs_title"><p>[Module Name] Safety Package Formal Review</p></td>
 <td class="needs_id"><p><a class="reference internal" href="module/safety_mgt/module_safety_package_fdr.html#doc__mod_temp_module_name_safety_package_fdr">doc__mod_temp_module_name_safety_package_fdr</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>NO</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-even"><td class="needs_title"><p>[Module Name] Safety Plan</p></td>
+<tr class="need row-odd"><td class="needs_title"><p>[Module Name] Safety Plan</p></td>
 <td class="needs_id"><p><a class="reference internal" href="module/safety_mgt/module_safety_plan.html#doc__mod_temp_module_name_safety_plan">doc__mod_temp_module_name_safety_plan</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>NO</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-odd"><td class="needs_title"><p>[Module Name] Safety Plan Formal Review</p></td>
+<tr class="need row-even"><td class="needs_title"><p>[Module Name] Safety Plan Formal Review</p></td>
 <td class="needs_id"><p><a class="reference internal" href="module/safety_mgt/module_safety_plan_fdr.html#doc__mod_temp_module_name_safety_plan_fdr">doc__mod_temp_module_name_safety_plan_fdr</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>NO</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-even"><td class="needs_title"><p>[Module Name] Security Manual</p></td>
+<tr class="need row-odd"><td class="needs_title"><p>[Module Name] Security Manual</p></td>
 <td class="needs_id"><p><a class="reference internal" href="module/manuals/security_manual.html#doc__mod_temp_module_name_security_manual">doc__mod_temp_module_name_security_manual</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>YES</p></td>
-<td class="needs_status"><p>draft</p></td>
+<td class="needs_status"><p>valid</p></td>
 </tr>
-<tr class="need row-odd"><td class="needs_title"><p>[Module Name] Security Package Formal Review</p></td>
+<tr class="need row-even"><td class="needs_title"><p>[Module Name] Security Package Formal Review</p></td>
 <td class="needs_id"><p><a class="reference internal" href="module/security_mgt/module_security_package_fdr.html#doc__mod_temp_module_name_sec_pkg_fdr">doc__mod_temp_module_name_sec_pkg_fdr</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>YES</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-even"><td class="needs_title"><p>[Module Name] Security Plan</p></td>
+<tr class="need row-odd"><td class="needs_title"><p>[Module Name] Security Plan</p></td>
 <td class="needs_id"><p><a class="reference internal" href="module/security_mgt/module_security_plan.html#doc__mod_temp_module_name_security_plan">doc__mod_temp_module_name_security_plan</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>YES</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-odd"><td class="needs_title"><p>[Module Name] Security Plan Formal Review</p></td>
+<tr class="need row-even"><td class="needs_title"><p>[Module Name] Security Plan Formal Review</p></td>
 <td class="needs_id"><p><a class="reference internal" href="module/security_mgt/module_security_plan_fdr.html#doc__mod_temp_module_name_security_plan_fdr">doc__mod_temp_module_name_security_plan_fdr</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>YES</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-even"><td class="needs_title"><p>[Module Name] User Manual</p></td>
+<tr class="need row-odd"><td class="needs_title"><p>[Module Name] User Manual</p></td>
 <td class="needs_id"><p><a class="reference internal" href="module/manuals/user_manual.html#doc__mod_temp_module_name_user_manual">doc__mod_temp_module_name_user_manual</a></p></td>
 <td class="needs_safety"><p>QM</p></td>
 <td class="needs_security"><p>NO</p></td>
 <td class="needs_status"><p>draft</p></td>
 </tr>
-<tr class="need row-odd"><td class="needs_title"><p>[Module Name] Verification Report</p></td>
-<td class="needs_id"><p><a class="reference internal" href="verification_report/module_verification_report.html#doc__mod_temp_verification_report">doc__mod_temp_verification_report</a></p></td>
+<tr class="need row-even"><td class="needs_title"><p>Training module verification report formal Review</p></td>
+<td class="needs_id"><p><a class="reference internal" href="verification_report/module_verification_report_fdr.html#doc__training_module_verification_report_fdr">doc__training_module_verification_report_fdr</a></p></td>
 <td class="needs_safety"><p>ASIL_B</p></td>
 <td class="needs_security"><p>NO</p></td>
-<td class="needs_status"><p>draft</p></td>
+<td class="needs_status"><p>valid</p></td>
+</tr>
+<tr class="need row-odd"><td class="needs_title"><p>Training_Module Release Note</p></td>
+<td class="needs_id"><p><a class="reference internal" href="module/release/release_note.html#doc__training_module_release_note">doc__training_module_release_note</a></p></td>
+<td class="needs_safety"><p>ASIL_B</p></td>
+<td class="needs_security"><p>NO</p></td>
+<td class="needs_status"><p>valid</p></td>
+</tr>
+<tr class="need row-even"><td class="needs_title"><p>Training_Module Release Note formal Review</p></td>
+<td class="needs_id"><p><a class="reference internal" href="module/release/release_note_fdr.html#doc__training_module_release_note_fdr">doc__training_module_release_note_fdr</a></p></td>
+<td class="needs_safety"><p>ASIL_B</p></td>
+<td class="needs_security"><p>NO</p></td>
+<td class="needs_status"><p>valid</p></td>
+</tr>
+<tr class="need row-odd"><td class="needs_title"><p>Training_Module Verification Report</p></td>
+<td class="needs_id"><p><a class="reference internal" href="verification_report/module_verification_report.html#doc__training_module_verification_report">doc__training_module_verification_report</a></p></td>
+<td class="needs_safety"><p>ASIL_B</p></td>
+<td class="needs_security"><p>NO</p></td>
+<td class="needs_status"><p>valid</p></td>
 </tr>
 </tbody>
 </table>
